@@ -3,9 +3,12 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 import Formulario from "./components/Formulario";
+import  "./api/useOllamaChat";
+import { History } from "./components/History";
 
 function App() {
   const [count, setCount] = useState(0)
+  
 
   return (
     <>
